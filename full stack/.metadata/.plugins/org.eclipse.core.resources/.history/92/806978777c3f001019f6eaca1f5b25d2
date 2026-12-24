@@ -1,0 +1,38 @@
+package first;
+
+public class Student {
+
+    protected int rollnumber = 8;
+  protected String name = "manasa";
+   protected String email;
+   private boolean isAttendance;
+     protected String password;
+    
+     
+    void setAttendance(boolean flag) {
+    	isAttendance = flag;
+    	System.out.println("trainer assigned attendance");
+    }
+    
+    
+    public Student() {
+    	System.out.println("constructor");
+    }
+    
+   protected void Checking() {
+    	System.out.println("checking");
+    	
+    }
+  protected void Checking2() {
+    	Checking();
+    }
+
+
+public char[] getAttendance() {
+	// TODO Auto-generated method stub
+	return null;
+}
+	}
+
+
+

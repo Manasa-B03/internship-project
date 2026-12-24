@@ -1,0 +1,16 @@
+package first;
+
+public class Student {
+
+    static int rollnumber = 8;
+    String name = "manasa";
+    String email;
+    String password;
+    	public static void main(String[] args) {
+    		Student obj = new Student();
+    		obj.password = "mana";
+    	System.out.println(obj.password);
+    }
+	}
+
+

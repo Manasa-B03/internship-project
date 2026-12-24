@@ -1,0 +1,26 @@
+
+package first;
+
+public class second {
+
+	public static void main(String[] args) {
+		Pubg p = new Pubg();
+		p.killing();
+	}
+}
+class Pubg{
+	int weapons = 10;
+	int maps = 32;
+	int players = 200;
+	int count;
+	int savedCount;
+	
+	 void killing() {
+		 count++;
+		 System.out.println("no of kills "+count);
+	 }
+	 void saving() {
+		 savedCount++;
+		 System.out.println("no of saved persons "+savedCount);
+	 }
+}

@@ -1,0 +1,14 @@
+package first;
+
+public class Trainer {
+	public static void main(String[] args) {
+	   Student manasa = new Student();
+	   manasa.email = "manasa21@gmail.com";
+		manasa.password = "121";
+	
+		System.out.println(manasa.email);
+		System.out.println(manasa.password);
+		manasa.Checking();
+	}
+
+}

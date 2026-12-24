@@ -1,0 +1,24 @@
+package first;
+
+public class check {
+
+	public static void main(String[] args) {
+		Avm avm = new Avm();
+		System.out.println(avm.add());
+		avm.hello();
+		avm.codetantra("manasa");
+	}
+
+}
+class Avm{
+	int add() {
+		return 12+12;
+		
+	}
+		void hello() {
+			System.out.println("hello");
+	}
+		void codetantra(String name) {
+			System.out.println("hello"+name+", Welcome to codetantra");
+		}
+}

@@ -1,0 +1,23 @@
+package first;
+
+public class Student {
+
+    static int rollnumber = 8;
+    String name = "manasa";
+    String email;
+    String password;
+    	
+    public Student() {
+    	System.out.println("constructor");
+    }
+    
+    void Checking() {
+    	System.out.println("checking");
+    	
+    }
+    void Checking2() {
+    	Checking();
+    }
+	}
+
+
